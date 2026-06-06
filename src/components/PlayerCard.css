@@ -1,0 +1,163 @@
+/* 球员卡片 */
+
+.player-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-bottom: 8px;
+}
+
+.player-card:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--gold-dark);
+}
+
+.player-card--expanded {
+  border-color: var(--gold);
+}
+
+.player-card__header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.player-card__info {
+  flex: 1;
+  min-width: 0;
+}
+
+.player-card__name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.player-card__meta {
+  display: flex;
+  gap: 8px;
+  font-size: 0.68rem;
+  color: var(--text-muted);
+}
+
+.player-card__position {
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.player-card__value {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--gold-light);
+  white-space: nowrap;
+}
+
+/* 详情展开区 */
+.player-card__details {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-color);
+}
+
+.player-card__attr-row {
+  display: flex;
+  gap: 12px;
+}
+
+.player-card__attr-group {
+  flex: 1;
+}
+
+.player-card__attr-label {
+  font-size: 0.6rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.player-card__attr-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+/* 属性条 */
+.attr-bar {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.attr-bar__label {
+  font-size: 0.6rem;
+  color: var(--text-secondary);
+  width: 24px;
+  flex-shrink: 0;
+}
+
+.attr-bar__track {
+  flex: 1;
+  height: 4px;
+  background: var(--bg-primary);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.attr-bar__fill {
+  height: 100%;
+  border-radius: 2px;
+  transition: width 0.3s;
+}
+
+.attr-bar__fill--high { background: var(--accent-green); }
+.attr-bar__fill--mid { background: var(--gold); }
+.attr-bar__fill--low { background: var(--text-muted); }
+
+.attr-bar__num {
+  font-size: 0.62rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  width: 16px;
+  text-align: right;
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.player-card__footer {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+  font-size: 0.65rem;
+  color: var(--text-muted);
+}
+
+/* 暂无数据 */
+.no-data {
+  text-align: center;
+  color: var(--text-muted);
+  padding: 40px 0;
+  font-size: 0.9rem;
+}
+
+.no-data__action {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 24px;
+  background: var(--gold);
+  color: var(--bg-primary);
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+}

@@ -1,0 +1,124 @@
+/* 页面通用样式 */
+
+.page-section {
+  margin-bottom: 12px;
+}
+
+.placeholder-text {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  text-align: center;
+  padding: 20px 0;
+  font-style: italic;
+}
+
+.help-text {
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  text-align: center;
+  padding: 4px 0;
+}
+
+/* 页面标题 */
+.page-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+  padding: 0 4px;
+}
+
+/* 列表项 */
+.list-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border-color);
+  transition: background 0.15s;
+}
+.list-item:last-child {
+  border-bottom: none;
+}
+.list-item:hover {
+  background: var(--bg-card-hover);
+}
+.list-item__left {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.list-item__name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+.list-item__sub {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+.list-item__right {
+  text-align: right;
+}
+.list-item__value {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+.list-item__badge {
+  display: inline-block;
+  padding: 2px 8px;
+  font-size: 0.65rem;
+  font-weight: 600;
+  border-radius: 10px;
+  background: rgba(230, 180, 80, 0.12);
+  color: var(--gold);
+}
+
+/* 表格样式 */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.78rem;
+}
+.data-table th {
+  text-align: left;
+  padding: 6px 8px;
+  color: var(--text-muted);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.65rem;
+  letter-spacing: 0.4px;
+  border-bottom: 1px solid var(--border-color);
+}
+.data-table td {
+  padding: 6px 8px;
+  border-bottom: 1px solid rgba(48, 54, 61, 0.5);
+  color: var(--text-primary);
+}
+.data-table tr:hover td {
+  background: rgba(230, 180, 80, 0.04);
+}
+
+/* 数值颜色 */
+.gold { color: var(--gold); }
+.green { color: var(--accent-green); }
+.red { color: var(--accent-red); }
+.blue { color: var(--accent-blue); }
+
+/* 评分 / OVR 圆形标记 */
+.ovr-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--bg-primary);
+  background: var(--gold);
+}
+.ovr-badge--high { background: var(--gold-light); }
+.ovr-badge--mid { background: var(--gold); }
+.ovr-badge--low { background: var(--text-muted); }

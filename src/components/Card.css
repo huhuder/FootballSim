@@ -1,0 +1,64 @@
+/* 卡片组件样式 */
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  transition: all 0.2s ease;
+  cursor: default;
+}
+
+.card--clickable {
+  cursor: pointer;
+}
+
+.card:hover {
+  background: var(--bg-card-hover);
+}
+
+.card--highlight {
+  border-color: var(--gold);
+  box-shadow: 0 0 12px rgba(230, 180, 80, 0.15);
+}
+
+.card--gold:hover { border-color: var(--gold-light); }
+.card--green:hover { border-color: var(--accent-green); }
+.card--red:hover { border-color: var(--accent-red); }
+.card--blue:hover { border-color: var(--accent-blue); }
+
+.card__title {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.card__body {
+  color: var(--text-primary);
+  font-size: 0.9rem;
+}
+
+/* 紧凑卡片 */
+.card--compact {
+  padding: 10px 12px;
+}
+.card--compact .card__title {
+  font-size: 0.75rem;
+  margin-bottom: 4px;
+  padding-bottom: 4px;
+}
+
+/* 无边卡片 */
+.card--flat {
+  background: transparent;
+  border: none;
+  padding: 8px 0;
+}
+.card--flat:hover {
+  background: transparent;
+}

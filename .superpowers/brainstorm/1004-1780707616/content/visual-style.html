@@ -1,0 +1,88 @@
+<h2>四种视觉风格方向</h2>
+<p class="subtitle">点击你倾向的方向，可多选参考</p>
+
+<div class="options" data-multiselect>
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>绿茵古典</h3>
+      <p>深绿草皮底色、羊皮纸纹理、衬线字体、金色点缀。像翻开一本旧足球年鉴——沉稳、有历史感，适合策略游戏。</p>
+      <div style="margin-top:10px; padding:16px; border-radius:6px; background:linear-gradient(135deg, #1a3a1a, #2d5a2d); border:1px solid #c9a84c;">
+        <div style="font-family:Georgia,serif; color:#c9a84c; font-size:18px; font-weight:bold; margin-bottom:6px;">BALLON D'OR</div>
+        <div style="font-family:Georgia,serif; color:#c9a84c; font-size:14px; margin-bottom:10px; opacity:0.9;">Lionel Messi · 2023</div>
+        <div style="background:#c9a84c; height:1px; margin-bottom:8px; opacity:0.3;"></div>
+        <div style="display:flex; gap:10px;">
+          <div style="background:rgba(201,168,76,0.15); border:1px solid rgba(201,168,76,0.3); border-radius:4px; padding:6px 12px; color:#f0e6c0; font-size:12px; font-family:Georgia,serif;">OVR 91</div>
+          <div style="background:rgba(201,168,76,0.15); border:1px solid rgba(201,168,76,0.3); border-radius:4px; padding:6px 12px; color:#f0e6c0; font-size:12px; font-family:Georgia,serif;">价值 €120M</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>战术板极简</h3>
+      <p>黑板底色、粉笔白线条、无衬线几何字体。像教练的战术板——信息密度高、功能至上，天然契合比赛战术展示。</p>
+      <div style="margin-top:10px; padding:16px; border-radius:6px; background:#1a1a1a; border:1px solid #333;">
+        <div style="font-family:'Courier New',monospace; color:#a0ff60; font-size:10px; margin-bottom:8px;">MATCHDAY 14 · PREMIER LEAGUE</div>
+        <div style="display:flex; gap:12px;">
+          <div style="flex:1;">
+            <div style="width:20px;height:20px;background:#a0ff60;border-radius:50%;margin:2px;display:inline-block;"></div>
+            <div style="width:20px;height:20px;background:#a0ff60;border-radius:50%;margin:2px;display:inline-block;"></div>
+            <div style="width:20px;height:20px;background:#a0ff60;border-radius:50%;margin:2px;display:inline-block;"></div>
+          </div>
+          <div style="background:rgba(160,255,96,0.1); border-radius:4px; padding:8px;">
+            <div style="color:#a0ff60; font-size:14px; font-family:monospace;">4-3-3</div>
+            <div style="color:#888; font-size:10px; font-family:monospace;">POS: 62%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>报纸排版风</h3>
+      <p>米黄新闻纸底、细栏排版、粗标题+正文混排。转会新闻、战报像读体育报头版——信息叙事感强，适合文字推演+数据并重的游戏。</p>
+      <div style="margin-top:10px; padding:16px; border-radius:2px; background:#f5f0e1; border:1px solid #ccc5b0;">
+        <div style="font-family:Georgia,serif; font-size:20px; font-weight:bold; color:#111; border-bottom:3px double #111; padding-bottom:4px; margin-bottom:6px;">THE FOOTBALL TIMES</div>
+        <div style="font-family:Georgia,serif; font-size:12px; font-weight:bold; color:#222; margin-bottom:3px;">姆巴佩天价转会皇马</div>
+        <div style="font-family:Georgia,serif; font-size:10px; color:#555; line-height:1.4;">巴黎圣日耳曼确认以创纪录的 €180M 出售姆巴佩，标志着欧洲足坛转会格局的重大转变……</div>
+        <div style="font-family:Georgia,serif; font-size:9px; color:#888; margin-top:4px; border-top:1px solid #ccc; padding-top:4px;">转会窗 第 3 周 · 资金余额 €240M · 阵容 24/25 人</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="d" onclick="toggleSelect(this)">
+    <div class="letter">D</div>
+    <div class="content">
+      <h3>暗金仪表盘</h3>
+      <p>深色玻璃拟态、暖金+铜色数据面板、圆角卡片。像坐在豪华董事包厢看数据大屏——现代、精致，数值和进度一目了然。</p>
+      <div style="margin-top:10px; padding:16px; border-radius:8px; background:linear-gradient(145deg, #0d1117, #161b22); border:1px solid #30363d;">
+        <div style="font-family:system-ui,sans-serif; color:#e6b450; font-size:11px; text-transform:uppercase; letter-spacing:1px; margin-bottom:10px;">CLUB DASHBOARD</div>
+        <div style="display:flex; gap:8px;">
+          <div style="flex:1; background:rgba(230,180,80,0.06); border:1px solid rgba(230,180,80,0.2); border-radius:6px; padding:10px; text-align:center;">
+            <div style="color:#e6b450; font-size:20px; font-weight:bold;">78</div>
+            <div style="color:#8b949e; font-size:9px; text-transform:uppercase;">总评</div>
+          </div>
+          <div style="flex:1; background:rgba(230,180,80,0.06); border:1px solid rgba(230,180,80,0.2); border-radius:6px; padding:10px; text-align:center;">
+            <div style="color:#e6b450; font-size:20px; font-weight:bold;">€85M</div>
+            <div style="color:#8b949e; font-size:9px; text-transform:uppercase;">资金</div>
+          </div>
+          <div style="flex:1; background:rgba(230,180,80,0.06); border:1px solid rgba(230,180,80,0.2); border-radius:6px; padding:10px; text-align:center;">
+            <div style="color:#e6b450; font-size:20px; font-weight:bold;">3rd</div>
+            <div style="color:#8b949e; font-size:9px; text-transform:uppercase;">联赛排名</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="margin-top:24px; padding:16px; background:rgba(0,0,0,0.03); border-radius:6px;">
+  <p style="font-family:serif; font-size:13px; color:#555; margin:0;">
+    我的建议：<strong>D 暗金仪表盘</strong>作为主风格，<strong>B 战术板极简</strong>作为比赛页面的子风格。前者适合经营、转会、数据面板等 80% 的界面；后者天然契合 SVG 战术动画场景。两者都是深色系，切换无违和感。
+  </p>
+</div>

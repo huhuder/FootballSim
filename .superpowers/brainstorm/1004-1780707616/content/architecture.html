@@ -1,0 +1,112 @@
+<h2>整体架构：双线核心循环</h2>
+<p class="subtitle">经纪公司与俱乐部形成内循环，赛季为推进单位</p>
+
+<div class="section">
+  <h3>核心循环</h3>
+  <div class="mockup" style="background:#faf5eb; padding:30px 20px;">
+    <div class="mockup-body">
+      <svg viewBox="0 0 700 440" xmlns="http://www.w3.org/2000/svg" style="width:100%; max-width:680px;">
+        <!-- 外圈循环箭头 -->
+        <defs>
+          <marker id="arrowhead" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+            <polygon points="0 0, 8 3, 0 6" fill="#8B0000"/>
+          </marker>
+          <filter id="ink-bleed">
+            <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" result="noise"/>
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.5" xChannelSelector="R" yChannelSelector="G"/>
+          </filter>
+        </defs>
+
+        <!-- 左侧：经纪公司 -->
+        <rect x="20" y="60" width="280" height="320" rx="8" fill="none" stroke="#2C1810" stroke-width="2" stroke-dasharray="6,3" filter="url(#ink-bleed)"/>
+        <text x="160" y="88" text-anchor="middle" font-family="serif" font-size="16" fill="#2C1810" font-weight="bold">经纪公司</text>
+
+        <!-- 经纪公司子模块 -->
+        <rect x="40" y="100" width="240" height="35" rx="4" fill="#f0e6d3" stroke="#8B0000" stroke-width="1"/>
+        <text x="160" y="123" text-anchor="middle" font-family="serif" font-size="13" fill="#2C1810">球探网络 · 发掘新星</text>
+
+        <rect x="40" y="145" width="240" height="35" rx="4" fill="#f0e6d3" stroke="#8B0000" stroke-width="1"/>
+        <text x="160" y="168" text-anchor="middle" font-family="serif" font-size="13" fill="#2C1810">签约谈判 · 人才储备</text>
+
+        <rect x="40" y="190" width="240" height="35" rx="4" fill="#f0e6d3" stroke="#8B0000" stroke-width="1"/>
+        <text x="160" y="213" text-anchor="middle" font-family="serif" font-size="13" fill="#2C1810">训练培养 · 提升身价</text>
+
+        <rect x="40" y="235" width="240" height="35" rx="4" fill="#f0e6d3" stroke="#8B0000" stroke-width="1"/>
+        <text x="160" y="258" text-anchor="middle" font-family="serif" font-size="13" fill="#2C1810">转会交易 · 赚取佣金</text>
+
+        <rect x="40" y="280" width="240" height="35" rx="4" fill="#f0e6d3" stroke="#8B0000" stroke-width="1"/>
+        <text x="160" y="303" text-anchor="middle" font-family="serif" font-size="13" fill="#2C1810">赞助合约 · 商业抽成</text>
+
+        <rect x="40" y="325" width="240" height="35" rx="4" fill="#f0e6d3" stroke="#8B0000" stroke-width="1"/>
+        <text x="160" y="348" text-anchor="middle" font-family="serif" font-size="13" fill="#2C1810">奢侈品 · 财富展示</text>
+
+        <!-- 右侧：俱乐部 -->
+        <rect x="370" y="60" width="280" height="320" rx="8" fill="none" stroke="#2C1810" stroke-width="2" stroke-dasharray="6,3" filter="url(#ink-bleed)"/>
+        <text x="510" y="88" text-anchor="middle" font-family="serif" font-size="16" fill="#2C1810" font-weight="bold">足球俱乐部</text>
+
+        <rect x="390" y="100" width="240" height="35" rx="4" fill="#f0e6d3" stroke="#2C1810" stroke-width="1"/>
+        <text x="510" y="123" text-anchor="middle" font-family="serif" font-size="13" fill="#2C1810">设施建设 · 球场/训练基地</text>
+
+        <rect x="390" y="145" width="240" height="35" rx="4" fill="#f0e6d3" stroke="#2C1810" stroke-width="1"/>
+        <text x="510" y="168" text-anchor="middle" font-family="serif" font-size="13" fill="#2C1810">阵容管理 · 战术编排</text>
+
+        <rect x="390" y="190" width="240" height="35" rx="4" fill="#f0e6d3" stroke="#2C1810" stroke-width="1"/>
+        <text x="510" y="213" text-anchor="middle" font-family="serif" font-size="13" fill="#2C1810">赛季征程 · SVG比赛</text>
+
+        <rect x="390" y="235" width="240" height="35" rx="4" fill="#f0e6d3" stroke="#2C1810" stroke-width="1"/>
+        <text x="510" y="258" text-anchor="middle" font-family="serif" font-size="13" fill="#2C1810">转会市场 · 买人卖人</text>
+
+        <rect x="390" y="280" width="240" height="35" rx="4" fill="#f0e6d3" stroke="#2C1810" stroke-width="1"/>
+        <text x="510" y="303" text-anchor="middle" font-family="serif" font-size="13" fill="#2C1810">青训梯队 · 自产新星</text>
+
+        <rect x="390" y="325" width="240" height="35" rx="4" fill="#f0e6d3" stroke="#2C1810" stroke-width="1"/>
+        <text x="510" y="348" text-anchor="middle" font-family="serif" font-size="13" fill="#2C1810">财政经营 · 赞助/票房/股</text>
+
+        <!-- 内循环箭头 -->
+        <path d="M320,220 C345,220 345,220 370,220" stroke="#8B0000" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+        <text x="345" y="210" text-anchor="middle" font-family="serif" font-size="10" fill="#8B0000">优先供给</text>
+
+        <path d="M320,250 C345,250 345,250 370,250" stroke="#2C1810" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+        <text x="345" y="268" text-anchor="middle" font-family="serif" font-size="10" fill="#2C1810">转会收入</text>
+
+        <!-- 赛季时间线底部 -->
+        <rect x="50" y="398" width="570" height="30" rx="4" fill="#2C1810" opacity="0.08"/>
+        <text x="335" y="418" text-anchor="middle" font-family="serif" font-size="12" fill="#2C1810">
+          季前准备 → 联赛上半程 → 冬季转会窗 → 联赛下半程 → 杯赛决赛 → 夏季转会窗 → 休赛期 · 循环推进
+        </text>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>技术架构分层</h3>
+  <div class="mockup" style="background:#faf5eb; padding:20px;">
+    <div class="mockup-body">
+      <table style="width:100%; font-family:serif; font-size:13px; border-collapse:collapse;">
+        <tr style="border-bottom:1px solid #2C1810;">
+          <td style="padding:8px; color:#8B0000; font-weight:bold; width:120px;">表现层</td>
+          <td style="padding:8px; color:#2C1810;">React 18 + 纯 CSS/SVG 水墨风 UI · rem/vw 移动端适配</td>
+        </tr>
+        <tr style="border-bottom:1px solid #2C1810;">
+          <td style="padding:8px; color:#8B0000; font-weight:bold;">逻辑层</td>
+          <td style="padding:8px; color:#2C1810;">Zustand 状态管理 · 赛季引擎 · 比赛模拟 · 转会算法 · 球员生成器</td>
+        </tr>
+        <tr style="border-bottom:1px solid #2C1810;">
+          <td style="padding:8px; color:#8B0000; font-weight:bold;">数据层</td>
+          <td style="padding:8px; color:#2C1810;">Dexie.js (IndexedDB) · 球员库 · 赛季存档 · 交易记录</td>
+        </tr>
+        <tr>
+          <td style="padding:8px; color:#8B0000; font-weight:bold;">构建层</td>
+          <td style="padding:8px; color:#2C1810;">Vite · PWA 离线支持 · 单 HTML 部署到 GitHub Pages</td>
+        </tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div style="margin-top:20px;">
+  <p style="font-family:serif; color:#8B0000; font-size:14px; text-align:center;">
+    双线内循环：经纪公司挖掘的潜力新星 → 优先低价供给自家俱乐部 → 俱乐部打出成绩提升球员身价 → 经纪公司赚取更高佣金
+  </p>
+</div>

@@ -1,0 +1,71 @@
+/* 统计面板 */
+
+.stat-panel {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+}
+
+.stat-panel--compact {
+  padding: 10px 12px;
+}
+
+.stat-panel__title {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.stat-panel__grid {
+  display: grid;
+  gap: 8px;
+}
+
+.stat-panel__grid--2 { grid-template-columns: repeat(2, 1fr); }
+.stat-panel__grid--3 { grid-template-columns: repeat(3, 1fr); }
+.stat-panel__grid--4 { grid-template-columns: repeat(4, 1fr); }
+
+.stat-panel__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 6px 4px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-primary);
+}
+
+.stat-panel__item--highlight {
+  background: rgba(230, 180, 80, 0.08);
+}
+
+.stat-panel__value {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.stat-panel__item--highlight .stat-panel__value {
+  color: var(--gold);
+}
+
+.stat-panel__label {
+  font-size: 0.6rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  margin-top: 2px;
+  text-align: center;
+}
+
+.stat-panel__sub {
+  font-size: 0.58rem;
+  color: var(--text-muted);
+  margin-top: 1px;
+}

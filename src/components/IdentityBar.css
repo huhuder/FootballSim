@@ -1,0 +1,94 @@
+/* 顶部身份切换栏 */
+
+.identity-bar {
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+  padding: 12px 16px;
+  position: sticky;
+  top: 0;
+  z-index: 90;
+}
+
+.identity-bar__main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.identity-bar__mode {
+  display: flex;
+  background: var(--bg-primary);
+  border-radius: var(--radius-sm);
+  padding: 2px;
+  gap: 2px;
+}
+
+.identity-bar__tab {
+  padding: 4px 14px;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.identity-bar__tab--active {
+  background: var(--gold);
+  color: var(--bg-primary);
+}
+
+.identity-bar__info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1px;
+}
+
+.identity-bar__club {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.identity-bar__season {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.identity-bar__stats {
+  display: flex;
+  gap: 16px;
+}
+
+.identity-bar__stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.identity-bar__stat-label {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.identity-bar__stat-value {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.identity-bar__stat-value.gold {
+  color: var(--gold);
+}
+
+.identity-bar__stars {
+  font-size: 0.72rem;
+  color: var(--gold);
+  letter-spacing: 1px;
+}

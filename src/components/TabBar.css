@@ -1,0 +1,50 @@
+/* 底部导航 */
+
+.tab-bar {
+  display: flex;
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 480px;
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border-color);
+  padding: 4px 0 env(safe-area-inset-bottom, 8px);
+  z-index: 100;
+}
+
+.tab-bar__item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 6px 0;
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: color 0.2s;
+  min-height: 52px;
+}
+
+.tab-bar__item--active {
+  color: var(--gold);
+}
+
+.tab-bar__icon {
+  width: 22px;
+  height: 22px;
+}
+
+.tab-bar__label {
+  font-size: 0.65rem;
+  font-weight: 500;
+}
+
+/* 页面主内容区域需要留出底部导航空间 */
+.page-content {
+  padding-bottom: 64px;
+}
