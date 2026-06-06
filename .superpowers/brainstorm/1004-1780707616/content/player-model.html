@@ -1,0 +1,214 @@
+<h2>球员属性数据模型</h2>
+<p class="subtitle">~1000人数据库的核心结构设计</p>
+
+<div class="section">
+  <h3>属性体系（6 大类 · 24 项）</h3>
+  <div class="mockup" style="background:#0d1117; padding:24px; border:1px solid #30363d;">
+    <div class="mockup-body">
+      <table style="width:100%; font-size:12px; border-collapse:collapse; color:#c9d1d9;">
+        <tr style="border-bottom:2px solid #e6b450;">
+          <th style="padding:8px 12px; text-align:left; color:#e6b450; font-size:11px; text-transform:uppercase;">类别</th>
+          <th style="padding:8px 12px; text-align:left; color:#e6b450; font-size:11px; text-transform:uppercase;">属性</th>
+          <th style="padding:8px 12px; text-align:center; color:#e6b450; font-size:11px; text-transform:uppercase;">范围</th>
+          <th style="padding:8px 12px; text-align:left; color:#e6b450; font-size:11px; text-transform:uppercase;">说明</th>
+        </tr>
+        <!-- 身体 -->
+        <tr style="border-bottom:1px solid #21262d;">
+          <td rowspan="4" style="padding:8px 12px; color:#ff7b72; font-weight:bold; vertical-align:top;">身体</td>
+          <td style="padding:6px 12px; color:#c9d1d9;">速度</td>
+          <td style="padding:6px 12px; text-align:center; color:#8b949e;">1–99</td>
+          <td style="padding:6px 12px; color:#8b949e;">冲刺与带球跑动速度</td>
+        </tr>
+        <tr style="border-bottom:1px solid #21262d;">
+          <td style="padding:6px 12px; color:#c9d1d9;">强壮</td>
+          <td style="padding:6px 12px; text-align:center; color:#8b949e;">1–99</td>
+          <td style="padding:6px 12px; color:#8b949e;">身体对抗、争顶能力</td>
+        </tr>
+        <tr style="border-bottom:1px solid #21262d;">
+          <td style="padding:6px 12px; color:#c9d1d9;">体能</td>
+          <td style="padding:6px 12px; text-align:center; color:#8b949e;">1–99</td>
+          <td style="padding:6px 12px; color:#8b949e;">耐力、恢复速度、伤病抗性</td>
+        </tr>
+        <tr style="border-bottom:1px solid #21262d;">
+          <td style="padding:6px 12px; color:#c9d1d9;">敏捷</td>
+          <td style="padding:6px 12px; text-align:center; color:#8b949e;">1–99</td>
+          <td style="padding:6px 12px; color:#8b949e;">转身、变向、反应速度</td>
+        </tr>
+        <!-- 技术 -->
+        <tr style="border-bottom:1px solid #21262d;">
+          <td rowspan="5" style="padding:8px 12px; color:#79c0ff; font-weight:bold; vertical-align:top;">技术</td>
+          <td style="padding:6px 12px; color:#c9d1d9;">射门</td>
+          <td style="padding:6px 12px; text-align:center; color:#8b949e;">1–99</td>
+          <td style="padding:6px 12px; color:#8b949e;">终结能力、远射精度</td>
+        </tr>
+        <tr style="border-bottom:1px solid #21262d;">
+          <td style="padding:6px 12px; color:#c9d1d9;">传球</td>
+          <td style="padding:6px 12px; text-align:center; color:#8b949e;">1–99</td>
+          <td style="padding:6px 12px; color:#8b949e;">短传/长传/传中综合</td>
+        </tr>
+        <tr style="border-bottom:1px solid #21262d;">
+          <td style="padding:6px 12px; color:#c9d1d9;">盘带</td>
+          <td style="padding:6px 12px; text-align:center; color:#8b949e;">1–99</td>
+          <td style="padding:6px 12px; color:#8b949e;">控球、过人技巧</td>
+        </tr>
+        <tr style="border-bottom:1px solid #21262d;">
+          <td style="padding:6px 12px; color:#c9d1d9;">防守</td>
+          <td style="padding:6px 12px; text-align:center; color:#8b949e;">1–99</td>
+          <td style="padding:6px 12px; color:#8b949e;">抢断、拦截、站位</td>
+        </tr>
+        <tr style="border-bottom:1px solid #21262d;">
+          <td style="padding:6px 12px; color:#c9d1d9;">定位球</td>
+          <td style="padding:6px 12px; text-align:center; color:#8b949e;">1–99</td>
+          <td style="padding:6px 12px; color:#8b949e;">任意球、角球、点球</td>
+        </tr>
+        <!-- 精神 -->
+        <tr style="border-bottom:1px solid #21262d;">
+          <td rowspan="4" style="padding:8px 12px; color:#d2a8ff; font-weight:bold; vertical-align:top;">精神</td>
+          <td style="padding:6px 12px; color:#c9d1d9;">决断</td>
+          <td style="padding:6px 12px; text-align:center; color:#8b949e;">1–99</td>
+          <td style="padding:6px 12px; color:#8b949e;">关键时刻决策质量</td>
+        </tr>
+        <tr style="border-bottom:1px solid #21262d;">
+          <td style="padding:6px 12px; color:#c9d1d9;">冷静</td>
+          <td style="padding:6px 12px; text-align:center; color:#8b949e;">1–99</td>
+          <td style="padding:6px 12px; color:#8b949e;">高压下发挥稳定性</td>
+        </tr>
+        <tr style="border-bottom:1px solid #21262d;">
+          <td style="padding:6px 12px; color:#c9d1d9;">领导力</td>
+          <td style="padding:6px 12px; text-align:center; color:#8b949e;">1–99</td>
+          <td style="padding:6px 12px; color:#8b949e;">队长潜质、带动队友</td>
+        </tr>
+        <tr style="border-bottom:1px solid #21262d;">
+          <td style="padding:6px 12px; color:#c9d1d9;">适应性</td>
+          <td style="padding:6px 12px; text-align:center; color:#8b949e;">1–99</td>
+          <td style="padding:6px 12px; color:#8b949e;">转会适应、战术切换</td>
+        </tr>
+        <!-- 位置 -->
+        <tr style="border-bottom:1px solid #21262d;">
+          <td rowspan="4" style="padding:8px 12px; color:#7ee787; font-weight:bold; vertical-align:top;">位置</td>
+          <td style="padding:6px 12px; color:#c9d1d9;">GK</td>
+          <td style="padding:6px 12px; text-align:center; color:#8b949e;">0–20</td>
+          <td style="padding:6px 12px; color:#8b949e;">门将熟练度</td>
+        </tr>
+        <tr style="border-bottom:1px solid #21262d;">
+          <td style="padding:6px 12px; color:#c9d1d9;">DEF</td>
+          <td style="padding:6px 12px; text-align:center; color:#8b949e;">0–20</td>
+          <td style="padding:6px 12px; color:#8b949e;">后卫熟练度（中卫/边卫）</td>
+        </tr>
+        <tr style="border-bottom:1px solid #21262d;">
+          <td style="padding:6px 12px; color:#c9d1d9;">MID</td>
+          <td style="padding:6px 12px; text-align:center; color:#8b949e;">0–20</td>
+          <td style="padding:6px 12px; color:#8b949e;">中场熟练度</td>
+        </tr>
+        <tr style="border-bottom:1px solid #21262d;">
+          <td style="padding:6px 12px; color:#c9d1d9;">FWD</td>
+          <td style="padding:6px 12px; text-align:center; color:#8b949e;">0–20</td>
+          <td style="padding:6px 12px; color:#8b949e;">前锋熟练度</td>
+        </tr>
+        <!-- 隐藏 -->
+        <tr style="border-bottom:1px solid #21262d;">
+          <td rowspan="4" style="padding:8px 12px; color:#f0883e; font-weight:bold; vertical-align:top;">隐藏</td>
+          <td style="padding:6px 12px; color:#c9d1d9;">潜力</td>
+          <td style="padding:6px 12px; text-align:center; color:#8b949e;">★☆☆–★★★</td>
+          <td style="padding:6px 12px; color:#8b949e;">成长上限，球探可见模糊评级</td>
+        </tr>
+        <tr style="border-bottom:1px solid #21262d;">
+          <td style="padding:6px 12px; color:#c9d1d9;">伤病倾向</td>
+          <td style="padding:6px 12px; text-align:center; color:#8b949e;">低/中/高</td>
+          <td style="padding:6px 12px; color:#8b949e;">玻璃人属性，隐藏不显示</td>
+        </tr>
+        <tr style="border-bottom:1px solid #21262d;">
+          <td style="padding:6px 12px; color:#c9d1d9;">大赛发挥</td>
+          <td style="padding:6px 12px; text-align:center; color:#8b949e;">1–20</td>
+          <td style="padding:6px 12px; color:#8b949e;">杯赛/关键战属性加成</td>
+        </tr>
+        <tr style="border-bottom:1px solid #21262d;">
+          <td style="padding:6px 12px; color:#c9d1d9;">合同态度</td>
+          <td style="padding:6px 12px; text-align:center; color:#8b949e;">忠诚/开放/贪婪</td>
+          <td style="padding:6px 12px; color:#8b949e;">影响续约难度和转会意愿</td>
+        </tr>
+        <!-- 动态 -->
+        <tr>
+          <td rowspan="3" style="padding:8px 12px; color:#e6b450; font-weight:bold; vertical-align:top;">动态</td>
+          <td style="padding:6px 12px; color:#c9d1d9;">状态</td>
+          <td style="padding:6px 12px; text-align:center; color:#8b949e;">↓ / → / ↑</td>
+          <td style="padding:6px 12px; color:#8b949e;">近期表现波动，±5 OVR</td>
+        </tr>
+        <tr style="border-bottom:1px solid #21262d;">
+          <td style="padding:6px 12px; color:#c9d1d9;">体能值</td>
+          <td style="padding:6px 12px; text-align:center; color:#8b949e;">0–100%</td>
+          <td style="padding:6px 12px; color:#8b949e;">赛时消耗，需轮换恢复</td>
+        </tr>
+        <tr>
+          <td style="padding:6px 12px; color:#c9d1d9;">士气</td>
+          <td style="padding:6px 12px; text-align:center; color:#8b949e;">0–100%</td>
+          <td style="padding:6px 12px; color:#8b949e;">出场时间/成绩/合同影响</td>
+        </tr>
+      </table>
+    </div>
+    <div class="mockup-header" style="color:#8b949e; font-size:10px;">球员数据模型 · 6类24项属性</div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>OVR 综合评分计算</h3>
+  <div class="mockup" style="background:#0d1117; padding:20px; border:1px solid #30363d;">
+    <div class="mockup-body">
+      <p style="color:#c9d1d9; font-family:monospace; font-size:12px; margin-bottom:12px;">
+        OVR = 身体均值×0.2 + 技术均值×0.3 + 精神均值×0.15 + 位置加权×0.25 + 动态调整×0.1
+      </p>
+      <p style="color:#8b949e; font-size:11px; margin:0;">
+        位置加权：按球员主位置，取该位置核心属性的加权值。例如前锋的射门权重>防守权重。
+      </p>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>程序化生成逻辑</h3>
+  <div class="mockup" style="background:#0d1117; padding:20px; border:1px solid #30363d;">
+    <div class="mockup-body">
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <div style="flex:1; min-width:140px; background:rgba(230,180,80,0.06); border:1px solid rgba(230,180,80,0.15); border-radius:4px; padding:12px;">
+          <div style="color:#e6b450; font-size:10px; text-transform:uppercase; margin-bottom:6px;">模板池</div>
+          <div style="color:#c9d1d9; font-size:11px; line-height:1.5;">
+            30+ 球员模板<br>
+            速度型边锋 · 站桩中锋<br>
+            节拍器中场 · 清道夫后卫
+          </div>
+        </div>
+        <div style="flex:1; min-width:140px; background:rgba(230,180,80,0.06); border:1px solid rgba(230,180,80,0.15); border-radius:4px; padding:12px;">
+          <div style="color:#e6b450; font-size:10px; text-transform:uppercase; margin-bottom:6px;">随机扰动</div>
+          <div style="color:#c9d1d9; font-size:11px; line-height:1.5;">
+            模板基准值 ±15%<br>
+            正态分布随机<br>
+            保证无完全相同的球员
+          </div>
+        </div>
+        <div style="flex:1; min-width:140px; background:rgba(230,180,80,0.06); border:1px solid rgba(230,180,80,0.15); border-radius:4px; padding:12px;">
+          <div style="color:#e6b450; font-size:10px; text-transform:uppercase; margin-bottom:6px;">真实球星</div>
+          <div style="color:#c9d1d9; font-size:11px; line-height:1.5;">
+            预设 50–80 位<br>
+            手写属性 · 锁定模板<br>
+            姆巴佩/哈兰德/贝林厄姆
+          </div>
+        </div>
+        <div style="flex:1; min-width:140px; background:rgba(230,180,80,0.06); border:1px solid rgba(230,180,80,0.15); border-radius:4px; padding:12px;">
+          <div style="color:#e6b450; font-size:10px; text-transform:uppercase; margin-bottom:6px;">年龄曲线</div>
+          <div style="color:#c9d1d9; font-size:11px; line-height:1.5;">
+            17–21 快速成长<br>
+            22–27 巅峰平台<br>
+            28–32 缓慢下滑<br>
+            33+ 加速衰退
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="margin-top:20px; padding:16px; background:rgba(230,180,80,0.08); border-left:2px solid #e6b450; border-radius:0 6px 6px 0;">
+  <p style="color:#e6b450; font-size:13px; margin:0; font-family:system-ui;">
+    隐藏属性（伤病倾向、合同态度、大赛发挥）在常规界面不可见，仅通过球探报告、比赛表现、谈判行为间接透露给玩家——这是深度模拟器区别于快餐游戏的关键。
+  </p>
+</div>

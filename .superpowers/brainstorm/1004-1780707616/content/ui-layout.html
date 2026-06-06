@@ -1,0 +1,142 @@
+<h2>UI 布局与导航结构</h2>
+<p class="subtitle">暗金仪表盘风格 · 手机端优先 · 双线切换</p>
+
+<div class="section">
+  <h3>顶部：双线切换 + 赛季状态栏</h3>
+  <div class="mockup" style="background:#0d1117; padding:0; border:1px solid #30363d; border-radius:8px; overflow:hidden;">
+    <div style="background:#161b22; padding:10px 14px; border-bottom:1px solid #30363d; display:flex; align-items:center; gap:10px;">
+      <div style="background:rgba(255,123,114,0.15); border:1px solid #ff7b72; border-radius:4px; padding:5px 12px; color:#ff7b72; font-size:11px; font-weight:bold; cursor:pointer;">经纪公司</div>
+      <div style="background:transparent; border:1px solid #30363d; border-radius:4px; padding:5px 12px; color:#8b949e; font-size:11px;">俱乐部</div>
+      <div style="flex:1;"></div>
+      <div style="color:#8b949e; font-size:10px; text-align:right;">
+        <div>2026/27 赛季</div>
+        <div style="color:#e6b450; font-size:9px;">夏季转会窗 · 第 4/12 轮</div>
+      </div>
+    </div>
+
+    <!-- 经纪公司主界面 -->
+    <div style="padding:14px;">
+      <!-- 统计卡 -->
+      <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:8px; margin-bottom:14px;">
+        <div style="background:rgba(230,180,80,0.06); border:1px solid rgba(230,180,80,0.15); border-radius:6px; padding:10px; text-align:center;">
+          <div style="color:#e6b450; font-size:18px; font-weight:bold;">€42M</div>
+          <div style="color:#8b949e; font-size:9px; text-transform:uppercase;">资金余额</div>
+        </div>
+        <div style="background:rgba(230,180,80,0.06); border:1px solid rgba(230,180,80,0.15); border-radius:6px; padding:10px; text-align:center;">
+          <div style="color:#e6b450; font-size:18px; font-weight:bold;">14</div>
+          <div style="color:#8b949e; font-size:9px; text-transform:uppercase;">旗下球员</div>
+        </div>
+        <div style="background:rgba(230,180,80,0.06); border:1px solid rgba(230,180,80,0.15); border-radius:6px; padding:10px; text-align:center;">
+          <div style="color:#7ee787; font-size:18px; font-weight:bold;">★★★</div>
+          <div style="color:#8b949e; font-size:9px; text-transform:uppercase;">声誉</div>
+        </div>
+      </div>
+
+      <!-- 球员列表 -->
+      <div style="color:#e6b450; font-size:10px; text-transform:uppercase; margin-bottom:8px;">旗下球员</div>
+      <div style="display:flex; flex-direction:column; gap:4px;">
+        <div style="display:flex; align-items:center; gap:8px; padding:8px; background:rgba(230,180,80,0.04); border:1px solid rgba(230,180,80,0.08); border-radius:4px;">
+          <div style="width:28px; height:28px; border-radius:50%; background:#30363d; flex-shrink:0;"></div>
+          <div style="flex:1; min-width:0;">
+            <div style="color:#c9d1d9; font-size:11px; font-weight:bold;">林浩然</div>
+            <div style="color:#8b949e; font-size:9px;">左边锋 · 19岁 · OVR 67</div>
+          </div>
+          <div style="color:#7ee787; font-size:10px; text-align:right;">€4.2M</div>
+        </div>
+        <div style="display:flex; align-items:center; gap:8px; padding:8px; background:rgba(230,180,80,0.04); border:1px solid rgba(230,180,80,0.08); border-radius:4px;">
+          <div style="width:28px; height:28px; border-radius:50%; background:#30363d; flex-shrink:0;"></div>
+          <div style="flex:1; min-width:0;">
+            <div style="color:#c9d1d9; font-size:11px; font-weight:bold;">马库斯·陈</div>
+            <div style="color:#8b949e; font-size:9px;">中场 · 22岁 · OVR 74</div>
+          </div>
+          <div style="color:#7ee787; font-size:10px; text-align:right;">€8.8M</div>
+        </div>
+        <div style="display:flex; align-items:center; gap:8px; padding:8px; background:rgba(230,180,80,0.04); border:1px solid rgba(230,180,80,0.08); border-radius:4px;">
+          <div style="width:28px; height:28px; border-radius:50%; background:#30363d; flex-shrink:0;"></div>
+          <div style="flex:1; min-width:0;">
+            <div style="color:#c9d1d9; font-size:11px; font-weight:bold;">卡洛斯·维拉</div>
+            <div style="color:#8b949e; font-size:9px;">前锋 · 24岁 · OVR 79</div>
+          </div>
+          <div style="color:#7ee787; font-size:10px; text-align:right;">€15.5M</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>底部导航（5 项）</h3>
+  <div class="mockup" style="background:#0d1117; padding:0; border:1px solid #30363d; border-radius:8px; overflow:hidden;">
+    <div style="display:flex; border-bottom:1px solid #21262d;">
+      <div style="flex:1; padding:10px 4px; text-align:center; border-bottom:2px solid #e6b450;">
+        <div style="color:#e6b450; font-size:14px;">⚽</div>
+        <div style="color:#e6b450; font-size:9px;">阵容</div>
+      </div>
+      <div style="flex:1; padding:10px 4px; text-align:center;">
+        <div style="color:#8b949e; font-size:14px;">⇄</div>
+        <div style="color:#8b949e; font-size:9px;">转会</div>
+      </div>
+      <div style="flex:1; padding:10px 4px; text-align:center;">
+        <div style="color:#8b949e; font-size:14px;">◉</div>
+        <div style="color:#8b949e; font-size:9px;">赛事</div>
+      </div>
+      <div style="flex:1; padding:10px 4px; text-align:center;">
+        <div style="color:#8b949e; font-size:14px;">⛭</div>
+        <div style="color:#8b949e; font-size:9px;">经营</div>
+      </div>
+      <div style="flex:1; padding:10px 4px; text-align:center;">
+        <div style="color:#8b949e; font-size:14px;">⋯</div>
+        <div style="color:#8b949e; font-size:9px;">更多</div>
+      </div>
+    </div>
+
+    <div style="padding:14px;">
+      <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:8px;">
+        <div style="border:1px solid #21262d; border-radius:4px; padding:10px; background:rgba(230,180,80,0.03);">
+          <div style="color:#e6b450; font-size:10px;">球探</div>
+          <div style="color:#8b949e; font-size:9px;">LV.3 · 3个空位</div>
+        </div>
+        <div style="border:1px solid #21262d; border-radius:4px; padding:10px; background:rgba(230,180,80,0.03);">
+          <div style="color:#e6b450; font-size:10px;">教练</div>
+          <div style="color:#8b949e; font-size:9px;">LV.2 · 训练+12%</div>
+        </div>
+        <div style="border:1px solid #21262d; border-radius:4px; padding:10px; background:rgba(230,180,80,0.03);">
+          <div style="color:#e6b450; font-size:10px;">商务经理</div>
+          <div style="color:#8b949e; font-size:9px;">LV.2 · 赞助×1.5</div>
+        </div>
+        <div style="border:1px solid #21262d; border-radius:4px; padding:10px; background:rgba(230,180,80,0.03);">
+          <div style="color:#e6b450; font-size:10px;">办事处</div>
+          <div style="color:#8b949e; font-size:9px;">LV.2 · 容量18人</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>俱乐部切换到比赛场景（战术板风格切换）</h3>
+  <div class="mockup" style="background:#1a1a1a; padding:0; border:1px solid #333; border-radius:8px; overflow:hidden;">
+    <div style="background:#0d1117; padding:8px 14px; border-bottom:1px solid #333; display:flex; align-items:center; gap:10px;">
+      <div style="background:transparent; border:1px solid #30363d; border-radius:4px; padding:5px 12px; color:#8b949e; font-size:11px;">经纪公司</div>
+      <div style="background:rgba(126,231,135,0.15); border:1px solid #7ee787; border-radius:4px; padding:5px 12px; color:#7ee787; font-size:11px; font-weight:bold;">俱乐部</div>
+      <div style="flex:1;"></div>
+      <div style="color:#8b949e; font-size:10px;">英超 · 第14轮</div>
+    </div>
+    <div style="padding:14px;">
+      <div style="text-align:center; padding:20px 0;">
+        <div style="color:#a0ff60; font-size:13px; font-family:monospace;">MATCHDAY</div>
+        <div style="color:#c9d1d9; font-size:18px; font-weight:bold; margin:4px 0;">曼联 vs 阿森纳</div>
+        <div style="color:#8b949e; font-size:10px; font-family:monospace;">老特拉福德 · 76,000人</div>
+        <div style="margin-top:12px; padding:8px 24px; border:1px solid #a0ff60; border-radius:4px; color:#a0ff60; font-size:13px; display:inline-block; font-family:monospace;">
+          开始比赛
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="margin-top:20px; padding:16px; background:rgba(230,180,80,0.08); border-left:2px solid #e6b450; border-radius:0 6px 6px 0;">
+  <p style="color:#e6b450; font-size:13px; margin:0; font-family:system-ui;">
+    5 项底部导航根据当前身份动态切换内容：经纪公司模式显示球员/球探/教练/商务；俱乐部模式切换为阵容/转会/赛事/设施。比赛页面自动切为战术板暗绿风格。
+  </p>
+</div>

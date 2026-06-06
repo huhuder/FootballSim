@@ -1,0 +1,86 @@
+<h2>位置熟练度：粒度选择</h2>
+<p class="subtitle">当前方案（GK/DEF/MID/FWD 四档）确实太粗，以下是三种升级方案</p>
+
+<div class="options">
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>8 位置</h3>
+      <p style="color:#c9d1d9; font-size:13px;">
+        GK · CB · LB/RB · CDM · CM/CAM · LM/RM · LW/RW · ST/CF
+      </p>
+      <div style="margin-top:8px; background:rgba(230,180,80,0.06); border-radius:4px; padding:10px;">
+        <p style="color:#8b949e; font-size:11px; margin:0;">
+          左右对称合并，边锋和边后卫不区分左右脚。<br>
+          每条熟练度 0–20，共用 8 个字段。<br>
+          <span style="color:#7ee787;">适合：1000人规模，数据简洁，够用</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>11 位置（区分左右）</h3>
+      <p style="color:#c9d1d9; font-size:13px;">
+        GK · CB · LB · RB · CDM · CM · CAM · LM · RM · LW · RW · ST
+      </p>
+      <div style="margin-top:8px; background:rgba(230,180,80,0.06); border-radius:4px; padding:10px;">
+        <p style="color:#8b949e; font-size:11px; margin:0;">
+          左边锋 LW 和右边锋 RW 独立计算，逆足边锋有独特价值。<br>
+          每条 0–20，12 个字段。<br>
+          <span style="color:#7ee787;">适合：追求真实感，转会市场更细腻</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>FM 式网格（15 格）</h3>
+      <p style="color:#c9d1d9; font-size:13px;">
+        按球场位置铺成 3 排 × 5 列的熟练度热力图
+      </p>
+      <div style="margin-top:8px; overflow:auto;">
+        <table style="border-collapse:collapse; font-size:10px; width:100%;">
+          <tr>
+            <td style="border:1px solid #30363d; padding:4px; text-align:center; color:#8b949e;">-</td>
+            <td style="border:1px solid #30363d; padding:4px; text-align:center; color:#e6b450;">20</td>
+            <td style="border:1px solid #30363d; padding:4px; text-align:center; color:#e6b450;">18</td>
+            <td style="border:1px solid #30363d; padding:4px; text-align:center; color:#e6b450;">16</td>
+            <td style="border:1px solid #30363d; padding:4px; text-align:center; color:#8b949e;">-</td>
+          </tr>
+          <tr>
+            <td style="border:1px solid #30363d; padding:4px; text-align:center; color:#79c0ff;">12</td>
+            <td style="border:1px solid #30363d; padding:4px; text-align:center; color:#79c0ff;">15</td>
+            <td style="border:1px solid #30363d; padding:4px; text-align:center; color:#7ee787; font-weight:bold;">20</td>
+            <td style="border:1px solid #30363d; padding:4px; text-align:center; color:#79c0ff;">14</td>
+            <td style="border:1px solid #30363d; padding:4px; text-align:center; color:#79c0ff;">10</td>
+          </tr>
+          <tr>
+            <td style="border:1px solid #30363d; padding:4px; text-align:center; color:#8b949e;">-</td>
+            <td style="border:1px solid #30363d; padding:4px; text-align:center; color:#e6b450;">17</td>
+            <td style="border:1px solid #30363d; padding:4px; text-align:center; color:#e6b450;">19</td>
+            <td style="border:1px solid #30363d; padding:4px; text-align:center; color:#e6b450;">15</td>
+            <td style="border:1px solid #30363d; padding:4px; text-align:center; color:#8b949e;">-</td>
+          </tr>
+        </table>
+        <p style="color:#8b949e; font-size:10px; margin:6px 0 0; text-align:center;">姆巴佩：主位置 LW(20) / ST(19) / RW(17)</p>
+      </div>
+      <div style="margin-top:6px; background:rgba(230,180,80,0.06); border-radius:4px; padding:10px;">
+        <p style="color:#8b949e; font-size:11px; margin:0;">
+          每条 0–20，每球员 15 个格子字段；视觉表现力强，但数据膨胀。<br>
+          <span style="color:#f0883e;">适合：硬核模拟，但对 1000 人规模偏重</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="margin-top:20px; padding:16px; background:rgba(230,180,80,0.08); border-left:2px solid #e6b450; border-radius:0 6px 6px 0;">
+  <p style="color:#e6b450; font-size:13px; margin:0; font-family:system-ui;">
+    建议选 <strong>B</strong>：11 位置区分左右，兼顾真实感和数据量。转会市场上一个左脚右边锋（RW 18, LW 6）和双脚边锋（RW 18, LW 15）的战术价值完全不同，这个差异值得保留。
+  </p>
+</div>
